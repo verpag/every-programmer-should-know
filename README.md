@@ -129,6 +129,10 @@ But knowing the stuff will help you become better! :muscle:*
 - [Without Coding](https://www.producthunt.com/@jurica87/collections/without-coding)
 - [Simpleicons](https://simpleicons.org/)
 
+### Product / Steam
+- :page_facing_up: [Steam Ürün Rehberi (Matilda için): bir Steam ürününde olması gerekenler](steam-urun-rehberi.md)
+- [On-Together örnek sayfası (SteamDB)](https://steamdb.info/app/3707400/)
+
 ### Where To Look For Further Info
 - [GeeksForGeeks](http://www.geeksforgeeks.org/)
 - [Dev.To](https://dev.to/)
